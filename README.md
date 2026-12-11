@@ -7,6 +7,8 @@ Telas: <img width="1195" height="862" alt="image" src="https://github.com/user-a
 <br/>
 <img width="1861" height="824" alt="Captura de tela de 2026-12-11 01-22-01" src="https://github.com/user-attachments/assets/14c38865-56a5-4a0d-84d5-3790685cde3c" />
 <img width="1920" height="1200" alt="Captura de tela de 2026-12-11 01-25-29" src="https://github.com/user-attachments/assets/a1e2f66c-23fa-426f-9338-da33a1b36fea" />
+<img width="1562" height="859" alt="Captura de tela de 2026-12-11 05-36-56" src="https://github.com/user-attachments/assets/863990f2-eb43-41b1-898a-e9ada08b8fa3" />
+
 
  Using Colab cache for faster access to the 'house-rent-prediction-dataset' dataset.
 Formato: (4746, 12)

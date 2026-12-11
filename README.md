@@ -11,7 +11,7 @@ Telas: <img width="1195" height="862" alt="image" src="https://github.com/user-a
 <img width="1562" height="859" alt="Captura de tela de 2026-12-11 05-36-56" src="https://github.com/user-attachments/assets/863990f2-eb43-41b1-898a-e9ada08b8fa3" />
 
 DESCRIÇÃO DO TESTE:
-UCaptura de ecrã com duas tabelas de um teste que compara três modelos de regressão supervisionada (RandomForest, HistGradientBoosting e RegressaoLinear) para ver qual tem melhor desempenho. A primeira tabela mostra a diferença do erro médio entre os modelos, o teste t, o p-value e o W e p-value de Wilcoxon com correção de Bonferroni; a segunda apresenta o diagnóstico dos resíduos de cada modelo.
+Teste que compara três modelos de regressão supervisionada (RandomForest, HistGradientBoosting e RegressaoLinear) para ver qual tem melhor desempenho. A primeira tabela mostra a diferença do erro médio entre os modelos, o teste t, o p-value e o W e p-value de Wilcoxon com correção de Bonferroni; a segunda apresenta o diagnóstico dos resíduos de cada modelo. Conclusão, o Randon Florest teve o melhor desempenho. 
 
 
 

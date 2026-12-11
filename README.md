@@ -78,7 +78,7 @@ HistGradientBoosting     -122.77     0.9436 2.324387e-17         2.0617
 
 
 
-*Testes estatistico:*
+*Testes estatistico:*<br>
 === Comparação Pareada de Erro Absoluto (alfa Bonferroni = 0.0167) ===
                                     Par  Dif_Erro_Medio (m1-m2)  t_stat  p_t (Bonf.)  W_wilcoxon  p_wilcoxon (Bonf.)
    RandomForest vs HistGradientBoosting                 -125.21 -1.6016 3.288860e-01    171062.0        1.000000e+00

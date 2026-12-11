@@ -3,6 +3,7 @@ We built a Python system designed to create a pipeline for validating a dataset 
 Dataset: https://www.kaggle.com/datasets/iamsouravbanerjee/house-rent-prediction-dataset(Que é do Kaggle hub
 Site: lookerstudio.google.com}
 Link do drive: https://drive.google.com/file/d/1tz-cgq_LGf5k0HkoTDjTIsC9kYG4-zgT/view?usp=sharing
+Link do dashboard: https://datastudio.google.com/reporting/25584ec8-8a52-4106-b949-ed995d901f37
 
 Telas: <img width="1195" height="862" alt="image" src="https://github.com/user-attachments/assets/978ff1e5-ebe9-4db6-97d3-1beac6718986" />
 <br/>
